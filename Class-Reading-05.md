@@ -19,7 +19,7 @@ When adding a node with an efficiency O(1) you should replace the current Head o
 Set Current equal to Head. This will guarantee us that we are starting from the very beginning.
 We can then instantiate the new node that we are adding. The values passed in as arguments into the Add() method will define what the value of the Node will be.
 
-### ## # Prerequisites
+### Prerequisites
 When constructing your code, a few things to keep in mind.
 
 When making a Linked List, you may want to require that at least one node gets passed in upon instantiation. This first node is what your Head and Current will point too.
