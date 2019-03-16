@@ -2,13 +2,13 @@
 
 * The Third-Party Application: "Client" - The client is the application that is attempting to get access to the user's account.The client needs a permission from the user in order to access the account.
 
-*The API: "Resource Server"
+* The API: "Resource Server"
 The resource server is the API server used to access the user's information.
 
-*The Authorization Server
+* The Authorization Server
 This is the server that presents the interface where the user approves or denies the request.
 
-*The User: "Resource Owner"
+* The User: "Resource Owner"
 The resource owner is the person who is giving access to some portion of their account.
 
 ## Creating an App
