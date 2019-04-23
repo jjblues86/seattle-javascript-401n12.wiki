@@ -1,6 +1,6 @@
-# Webpack - s a static module bundler for modern JavaScript applications. When webpack processes your application, it internally builds a dependency graph which maps every module your project needs and generates one or more bundles.
+### Webpack - is a static module bundler for modern JavaScript applications. When webpack processes your application, it internally builds a dependency graph which maps every module your project needs and generates one or more bundles.
 
-# Core Concepts of Webpack
+## Core Concepts of Webpack
 * Entry - An entry point indicates which module webpack should use to begin building out its internal dependency graph. 
 
 * Output - The output property tells webpack where to emit the bundles it creates and how to name these files.
